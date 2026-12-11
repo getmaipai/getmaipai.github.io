@@ -43,6 +43,11 @@
   .soon { display: inline-block; color: var(--muted); font-weight: 600; font-size: 0.92rem;
           border: 1.5px solid var(--line); border-radius: 999px; padding: 0.5rem 1.2rem; }
 
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.75rem; }
+  .shot { padding: 0 1.5rem 3rem; text-align: center; }
+  .shot img { max-width: 100%; height: auto; border-radius: 1.25rem; border: 1px solid var(--line); }
+  .shot figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.75rem; }
+
   .eco { padding: 0 1.5rem 3rem; text-align: center; }
   .eco img { max-width: 100%; height: auto; border-radius: 1.25rem; border: 1px solid var(--line); }
 
@@ -60,7 +65,20 @@
   </picture>
   <h1>Private, local AI that's actually yours.</h1>
   <p class="pitch">Your own AI at home, a robot companion, and apps to reach them anywhere, all on your own hardware, never the cloud.</p>
+  <div class="actions">
+    <a class="btn" href="https://getmaipai.github.io/home/">Get started</a>
+    <a class="btn ghost" href="https://github.com/getmaipai">View on GitHub</a>
+    <a class="btn ghost" href="https://github.com/sponsors/getmaipai">Sponsor</a>
+  </div>
 </header>
+
+<figure class="wrap shot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/home-media-dark.jpg">
+    <img src="assets/home-media-light.jpg" alt="The Media page in MaiPai Home: rows of album and podcast cover art under Made at home, New in your media and Recently played." width="1400" height="926">
+  </picture>
+  <figcaption>MaiPai Home on your own computer: your music, shows and podcasts in one private place.</figcaption>
+</figure>
 
 <section class="wrap eco">
   <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-ecosystem.png" alt="How the MaiPai products fit together: people and their devices reach MaiPai Home, which runs on MaiPai Stack; Go, Desktop and the web reach Home; Bot pairs with Home; local media and optional external services feed both">
@@ -142,6 +160,8 @@
 
 <footer>
   Say it like "my pie". Open source on <a href="https://github.com/getmaipai">GitHub</a>. Built by <a href="https://github.com/JesseWebDotCom">Jesse Torres</a>.<br>
+  MaiPai is free. <a href="https://github.com/sponsors/getmaipai">Sponsor it on GitHub</a> to pay for the hardware and time it takes to build.<br>
+  About: MaiPai was built with the help of AI. All code is tested and scanned before release.<br>
   No cookies, no tracking, nothing collected.
 </footer>
 
