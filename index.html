@@ -49,8 +49,14 @@
   .shot figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.75rem; }
 
   .eco { padding: 0 1.5rem 3rem; text-align: center; }
+  .eco .cap { color: var(--muted); font-size: 0.9rem; margin-top: 0.75rem; }
   .eco img { max-width: 100%; height: auto; border-radius: 1.25rem; border: 1px solid var(--line); }
 
+  .support { padding: 0 1.5rem 3.5rem; }
+  .support h2 { font-size: 1rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.75rem; }
+  .support ul { list-style: none; padding: 0; color: var(--muted); font-size: 0.92rem; }
+  .support li { padding: 0.3rem 0; border-top: 1px solid var(--line); }
+  .support a { color: var(--accent); }
   footer { border-top: 1px solid var(--line); padding: 2.75rem 1.5rem 3.25rem;
            text-align: center; font-size: 0.88rem; color: var(--muted); }
   footer a { color: inherit; }
@@ -82,9 +88,22 @@
 
 <section class="wrap eco">
   <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-ecosystem.png" alt="How the MaiPai products fit together: people and their devices reach MaiPai Home, which runs on MaiPai Stack; Go, Desktop and the web reach Home; Bot pairs with Home; local media and optional external services feed both">
+  <p class="cap">The diagram shows Home, Stack, Go, Desktop and Bot. StackChan and Reachy Mini are not in it: they work on their own, with your own model or with Home.</p>
 </section>
 
 <section class="wrap products">
+  <div class="card">
+    <div class="head">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-home-icon-dark.png">
+        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-home-icon-light.png" alt="">
+      </picture>
+      <div><h2>MaiPai Home</h2><span class="tag">The hub</span></div>
+    </div>
+    <p>Your own AI at home, for just you or everyone: chat, voice, pictures, video, music and podcasts in one private place on your own computer.</p>
+    <div class="foot"><a class="btn" href="https://getmaipai.github.io/home/">Get started</a></div>
+  </div>
+
   <div class="card">
     <div class="head">
       <picture>
@@ -99,70 +118,10 @@
 
   <div class="card">
     <div class="head">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-home-icon-dark.png">
-        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-home-icon-light.png" alt="">
-      </picture>
-      <div><h2>MaiPai Home</h2><span class="tag">The hub</span></div>
-    </div>
-    <p>Your own AI, at home. For just you or everyone: chat, voice, pictures, video, music and podcasts in one private place on your own computer.</p>
-    <div class="foot"><a class="btn" href="https://getmaipai.github.io/home/">Get started</a></div>
-  </div>
-
-  <div class="card">
-    <div class="head">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-brand-icon.png">
-        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-brand-icon.png" alt="">
-      </picture>
-      <div><h2>MaiPai Catalog</h2><span class="tag">Packages</span></div>
-    </div>
-    <p>New features and abilities for your Home and Bot, from one catalog: plugins, apps, companions and integrations, every one reviewed and signed.</p>
-    <div class="foot"><span class="soon">In the workshop</span></div>
-  </div>
-
-  <div class="card">
-    <div class="head">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-go-icon-dark.png">
-        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-go-icon-light.png" alt="">
-      </picture>
-      <div><h2>MaiPai Go</h2><span class="tag">iPhone &amp; Apple TV</span></div>
-    </div>
-    <p>iPhone and Apple TV app for your MaiPai Home and Bot: your own AI, media, and robot companion, wherever you are.</p>
-    <div class="foot"><span class="soon">In the workshop</span></div>
-  </div>
-
-  <div class="card">
-    <div class="head">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-desktop-icon-dark.png">
-        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-desktop-icon-light.png" alt="">
-      </picture>
-      <div><h2>MaiPai Desktop</h2><span class="tag">Mac &amp; Windows</span></div>
-    </div>
-    <p>Mac and Windows app for your MaiPai Home and Bot, right on your desktop, integrated with your dock and your computer.</p>
-    <div class="foot"><a class="btn" href="https://getmaipai.github.io/home/user/features/desktop/">Learn more</a></div>
-  </div>
-
-  <div class="card">
-    <div class="head">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-bot-icon-dark.png">
-        <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-bot-icon-light.png" alt="">
-      </picture>
-      <div><h2>MaiPai Bot</h2><span class="tag">Robot companion</span></div>
-    </div>
-    <p>A robot friend with its own onboard AI: it sees, hears, talks, thinks, moves, self-charges, and guards your home in sentry mode. It recognizes each person by face and voice, keeps its own memories, and learns and evolves with your family.</p>
-    <div class="foot"><span class="soon">In the workshop</span></div>
-  </div>
-
-  <div class="card">
-    <div class="head">
       <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-stackchan-icon-light.png" alt="">
       <div><h2>MaiPai for StackChan</h2><span class="tag">Desk robot firmware</span></div>
     </div>
-    <p>Firmware for the StackChan desk robot that keeps what you say at home. Use your own model or MaiPai Home. It is not in the diagram above; it works on its own.</p>
+    <p>Firmware for the StackChan desk robot that keeps what you say at home. Use your own model or MaiPai Home.</p>
     <div class="foot"><a class="btn" href="https://getmaipai.github.io/stackchan/">Get started</a> <a class="btn ghost" href="https://getmaipai.github.io/stackchan/playground/">Try it</a></div>
   </div>
 
@@ -171,9 +130,20 @@
       <img src="https://raw.githubusercontent.com/getmaipai/.github/main/brand/maipai-brand-icon.png" alt="">
       <div><h2>MaiPai for Reachy Mini</h2><span class="tag">Desk robot</span></div>
     </div>
-    <p>MaiPai for the Reachy Mini desk robot.</p>
+    <p>MaiPai for the Reachy Mini desk robot, built on your own hardware.</p>
     <div class="foot"><span class="soon">In development, not released yet</span></div>
   </div>
+</section>
+
+<section class="wrap support">
+  <h2>Supporting and coming</h2>
+  <ul>
+    <li><a href="https://github.com/getmaipai/commons">Commons</a>: shared libraries the products build on. <b>Available</b></li>
+    <li><a href="https://github.com/getmaipai/catalog">Catalog</a>: a signed list of add-ons for Home. <b>Pending</b>, no site yet</li>
+    <li>Go: iPhone and Apple TV app for Home. <b>Pending</b></li>
+    <li>Desktop: Mac and Windows app for Home. <b>Pending</b></li>
+    <li>Bot: a robot companion with its own onboard AI. <b>Pending</b>, being rethought</li>
+  </ul>
 </section>
 
 <footer>
